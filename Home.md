@@ -16,3 +16,13 @@ Poster
 <img alt="Natural_Selection_II_Poster_Wall.jpg" src="https://github.com/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
 <p>
+
+Intervista
+
+
+Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso _e potrai vederli crescere! Belli di papà!_ 
+
+mappa ed eventuale video
+
+
+
