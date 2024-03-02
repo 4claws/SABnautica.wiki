@@ -13,9 +13,6 @@ Poster
 </summary>
 
 <p>
-<a title="Natural_Selection_II_Poster_Wall.jpg" aria-label="Natural_Selection_II_Poster_Wall.jpg, (File)" class="Link--primary" href="/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.jpg">Natural_Selection_II_Poster_Wall.jpg</a>
+<img alt="Natural_Selection_II_Poster_Wall.jpg" src="https://github.com/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
-<a title="Natural_Selection_II_Poster_Wall.png" aria-label="Natural_Selection_II_Poster_Wall.png, (File)" class="Link--primary" href="/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.png">Natural_Selection_II_Poster_Wall.png</a>
-
-
-
+<p>
