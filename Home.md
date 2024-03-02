@@ -11,7 +11,11 @@ Essì, noi conosciamo tutti i segreti di questo mondo, e non solo.. vedi questo 
 <summary>
 Poster
 </summary>
-![](https://vignette.wikia.nocookie.net/subnautica/images/9/90/Natural_Selection_II_Poster_Wall.jpg/revision/latest?cb=20160130020336)
+
 <p>
+<a title="Natural_Selection_II_Poster_Wall.jpg" aria-label="Natural_Selection_II_Poster_Wall.jpg, (File)" class="Link--primary" href="/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.jpg">Natural_Selection_II_Poster_Wall.jpg</a>
+
+<a title="Natural_Selection_II_Poster_Wall.png" aria-label="Natural_Selection_II_Poster_Wall.png, (File)" class="Link--primary" href="/4claws/SABnautica/blob/main/Natural_Selection_II_Poster_Wall.png">Natural_Selection_II_Poster_Wall.png</a>
+
 
 
