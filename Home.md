@@ -25,7 +25,7 @@ Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li h
 
 mappa ed eventuale video
 
-E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. 
+E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. Come fare? basta non rispondere subito alla radio per non far avanzare il tempo.
 
 video
 
