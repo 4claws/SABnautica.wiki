@@ -9,4 +9,4 @@ Essì, noi conosciamo tutti i segreti di questo mondo, e non solo.. vedi questo 
 
 
 
-
+![](https://vignette.wikia.nocookie.net/subnautica/images/9/90/Natural_Selection_II_Poster_Wall.jpg/revision/latest?cb=20160130020336)
