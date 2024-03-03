@@ -21,9 +21,9 @@ Poster
 Intervista
 
 
-Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso _e potrai vederli crescere! Belli di papà!_ 
+Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso _e potrai vederli cresciuti! Belli di papà!_ 
 
-mappa ed eventuale video
+[Imperatori min 02.50](https://www.youtube.com/watch?v=xz51IF_Xn30)
 
 E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. Come fare? basta non rispondere subito alla radio per non far avanzare il tempo.
 
