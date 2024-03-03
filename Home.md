@@ -27,10 +27,24 @@ Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li h
 
 E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. Come fare? basta non rispondere subito alla radio per non far avanzare il tempo.
 
-video
+[Salvare la Sunbeam](https://www.youtube.com/watch?v=uUBgjDdM1o0)
 
 
 Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per recuperarli più facilmente. In caso contrario, ti lasciamo anche il video.
+
+save
+mappa
+video
+
+Passiamo ora a parlare di quanto possa esser bizzarro il comportamento di alcune creature del mare.
+I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo sai dal pda
+
+foto pda
+video warper
+
+terraformer
+
+[Terraformer](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
 
 
 
