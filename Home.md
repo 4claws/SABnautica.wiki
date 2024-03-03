@@ -18,10 +18,10 @@ Poster
 <p>
 </div>
 
-Intervista
+[intervista min 06.19](https://www.youtube.com/watch?v=_WoffHhvJrg&t=379s)
 
 
-Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso _e potrai vederli cresciuti! Belli di papà!_ 
+Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso e potrai vederli cresciuti! Belli di papà!
 
 [Imperatori min 02.50](https://www.youtube.com/watch?v=xz51IF_Xn30)
 
