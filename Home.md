@@ -65,4 +65,4 @@ Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avev
 
 ### Capsule 
 
-
+Il nostro viaggio è quasi 
