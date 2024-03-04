@@ -1,11 +1,15 @@
-### SABnautica
+# SABnautica
+
 Oh no! no! per favore Mike, non mangiarci! Ti diremo tutto!
+
+ ### Infezione nell'acquario
 
 Ecco, bravo, rimettici nel contenimento alieno e a proposito di questo...
 Sapevi che, mettendo un Fellow Sbircione avente l'enzima nell'acquario o nel contenimento alieno, questo curerà i pesci infetti? Ecco qua un video:
 
 [Infezione nell'acquario](https://www.youtube.com/watch?v=E1k8iYJyxg4)
 
+### Natural Selection 2
 
 Essì, noi conosciamo tutti i segreti di questo mondo, e non solo.. vedi questo poster qui? Pare si riferisca a Natural Selection 2, creato dagli stessi sviluppatori di Subnautica e appartenente allo stesso universo.
 <div>
@@ -22,15 +26,19 @@ Poster
 
 [intervista min 06.19](https://www.youtube.com/watch?v=_WoffHhvJrg&t=379s)
 
+### Imperatore
 
 Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso e potrai vederli cresciuti! Belli di papà!
 
 [Imperatori min 02.50](https://www.youtube.com/watch?v=xz51IF_Xn30)
 
+### Sunbeam
+
 E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. Come fare? basta non rispondere subito alla radio per non far avanzare il tempo.
 
 [Salvare la Sunbeam](https://www.youtube.com/watch?v=uUBgjDdM1o0)
 
+### Santuari
 
 Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per recuperarli più facilmente. In caso contrario, ti lasciamo anche il video.
 
@@ -38,12 +46,15 @@ save
 [mappa interattiva](https://subnauticamap.io/)
 video
 
+### Warper
+
 Passiamo ora a parlare di quanto possa esser bizzarro il comportamento di alcune creature del mare.
 I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo sai dal pda
 
 foto pda
 [Warper](https://www.youtube.com/watch?v=BBTGNPAxU_w)
 
+### Terraformer
 Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avevano inserito il terraformer, lo strumento per modellare il mondo. Chissà cosa sarebbe successo se fosse caduto in mani sbagliate! Forse lo scopriremo. Sebbene oggi lo strumento sia rimosso, esistono mod che lo reinseriscono. 
 
 [Terraformer](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
