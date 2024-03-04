@@ -4,7 +4,7 @@ Oh no! no! per favore Mike, non mangiarci! Ti diremo tutto!
 Ecco, bravo, rimettici nel contenimento alieno e a proposito di questo...
 Sapevi che, mettendo un Fellow Sbircione avente l'enzima nell'acquario o nel contenimento alieno, questo curerà i pesci infetti? Ecco qua un video:
 
-VIDEO
+[Infezione nell'acquario](https://www.youtube.com/watch?v=E1k8iYJyxg4)
 
 
 Essì, noi conosciamo tutti i segreti di questo mondo, e non solo.. vedi questo poster qui? Pare si riferisca a Natural Selection 2, creato dagli stessi sviluppatori di Subnautica e appartenente allo stesso universo.
@@ -35,16 +35,16 @@ E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori ven
 Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per recuperarli più facilmente. In caso contrario, ti lasciamo anche il video.
 
 save
-mappa
+[mappa interattiva](https://subnauticamap.io/)
 video
 
 Passiamo ora a parlare di quanto possa esser bizzarro il comportamento di alcune creature del mare.
 I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo sai dal pda
 
 foto pda
-video warper
+[Warper](https://www.youtube.com/watch?v=BBTGNPAxU_w)
 
-terraformer
+Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avevano inserito il terraformer, lo strumento per modellare il mondo. Chissà cosa sarebbe successo se fosse caduto in mani sbagliate! Forse lo scopriremo. Sebbene oggi lo strumento sia rimosso, esistono mod che lo reinseriscono. 
 
 [Terraformer](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
 
