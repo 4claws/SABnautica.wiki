@@ -1,4 +1,3 @@
-# SABnautica
 
 ### Oh no! no! per favore Mike, non mangiarci! Ti diremo tutto!
 
@@ -66,3 +65,7 @@ foto pda
 ## Capsule 
 
 ### Il nostro viaggio è quasi concluso. Foto di gruppo e poi tutto nella capsula del tempo! Non sai mai cosa puoi trovare dentro questi aggeggi. Pensa che un esploratore ha trovato un messaggio molto particolare. 
+
+<img alt="capsula dev.jpg" src="https://github.com/4claws/SABnautica/blob/main/capsula%20dev.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
+Qui, invece, per vedere le capsule lanciate fino ad ora [capsule](https://subnautica.unknownworlds.com/time-capsules) . In realtà non proprio tutte. Prima devono essere approvate e stando a reddit quelle NSFW o relative ad altri giochi verrebbero escluse. Ma intanto, chi farebbe mai una cosa del genere?
