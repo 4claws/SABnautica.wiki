@@ -6,15 +6,16 @@
 ### Ecco, bravo, rimettici nel contenimento alieno e a proposito di questo...
 ### Sapevi che, mettendo un Fellow Sbircione avente l'enzima nell'acquario o nel contenimento alieno, questo curerà i pesci infetti? Ecco qua un video:
 
-[Infezione nell'acquario](https://www.youtube.com/watch?v=E1k8iYJyxg4)
+### [Infezione nell'acquario](https://www.youtube.com/watch?v=E1k8iYJyxg4)
 
 ## Natural Selection 2
 
 ### Essì, noi conosciamo tutti i segreti di questo mondo, e non solo.. vedi questo poster qui? Pare si riferisca a Natural Selection 2, creato dagli stessi sviluppatori di Subnautica e appartenente allo stesso universo.
 <div>
 <details>
-<summary>
-Poster
+<summary>  
+
+### Poster
 </summary>
 
 <p>
@@ -23,23 +24,23 @@ Poster
 <p>
 </div>
 
-[intervista min 06.19](https://www.youtube.com/watch?v=_WoffHhvJrg&t=379s)
+### [intervista min 06.19](https://www.youtube.com/watch?v=_WoffHhvJrg&t=379s)
 
 ## Imperatore
 
 ### Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso e potrai vederli cresciuti! Belli di papà!
 
-[Imperatore](https://www.youtube.com/watch?v=xz51IF_Xn30)
+### [Imperatore](https://www.youtube.com/watch?v=xz51IF_Xn30)
 
 ##  Razzo
 ### Gli Imperatori ti hanno proprio salvato. Immagina cosa sarebbe successo se fossi partito prima di aver disattivato il cannone. Saresti esploso?
-[Razzo](https://www.youtube.com/watch?v=7gk5BgthxqE)
+### [Razzo](https://www.youtube.com/watch?v=7gk5BgthxqE)
 
 ## Sunbeam
 
 ### E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori venissero smaciullati dal cannone, trovando la cura e disattivandolo prima del loro arrivo. Come fare? basta non rispondere subito alla radio per non far avanzare il tempo.
 
-[Salvare la Sunbeam](https://www.youtube.com/watch?v=uUBgjDdM1o0)
+### [Salvare la Sunbeam](https://www.youtube.com/watch?v=uUBgjDdM1o0)
 
 ## Santuari
 
@@ -52,15 +53,30 @@ video
 ## Warper
 
 ### Passiamo ora a parlare di quanto possa esser bizzarro il comportamento di alcune creature del mare.
-### I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo sai dal pda
+### I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo intuisci dal pda.
 
-foto pda
-[Warper](https://www.youtube.com/watch?v=BBTGNPAxU_w)
+<div>
+<details>
+<summary>
+Pda Warper
+</summary>
+
+<p>
+<img alt="warper.PNG" src="https://github.com/4claws/SABnautica/blob/main/warper.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
+<img alt="parti di warper.PNG" src="https://github.com/4claws/SABnautica/blob/main/parti%20di%20warper.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
+<img alt="unità quarantena.PNG" src="https://github.com/4claws/SABnautica/blob/main/unit%C3%A0%20quarantena.PNG?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
+
+<p>
+</div>
+
+### [Warper amichevole](https://www.youtube.com/watch?v=BBTGNPAxU_w)
 
 ## Terraformer
 ### Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avevano inserito il terraformer, lo strumento per modellare il mondo. Chissà cosa sarebbe successo se fosse caduto in mani sbagliate! Forse lo scopriremo, perché sebbene oggi lo strumento sia rimosso, esistono mod che lo reinseriscono. 
 
-[Terraformer originale](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
+### [Terraformer originale](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
 
 ## Capsule 
 
