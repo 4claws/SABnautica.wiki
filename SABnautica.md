@@ -29,7 +29,7 @@ Poster
 
 ### Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso e potrai vederli cresciuti! Belli di papà!
 
-[Imperatori min 02.50] (https://www.youtube.com/watch?v=xz51IF_Xn30)
+[Imperatore](https://www.youtube.com/watch?v=xz51IF_Xn30)
 
 ##  Razzo
 ### Gli Imperatori ti hanno proprio salvato. Immagina cosa sarebbe successo se fossi partito prima di aver disattivato il cannone. Saresti esploso?
@@ -68,4 +68,4 @@ foto pda
 
 <img alt="capsula dev.jpg" src="https://github.com/4claws/SABnautica/blob/main/capsula%20dev.jpg?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 kzRgrI">
 
-Qui, invece, per vedere le capsule lanciate fino ad ora [capsule](https://subnautica.unknownworlds.com/time-capsules) . In realtà non proprio tutte. Prima devono essere approvate e stando a reddit quelle NSFW o relative ad altri giochi verrebbero escluse. Ma intanto, chi farebbe mai una cosa del genere?
+### [Qui](https://subnautica.unknownworlds.com/time-capsules), invece, per vedere le capsule lanciate fino ad ora. In realtà non proprio tutte. Prima devono essere approvate e stando a reddit quelle NSFW o relative ad altri giochi verrebbero escluse. Ma intanto, chi farebbe mai una cosa del genere?
