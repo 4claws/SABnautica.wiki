@@ -30,7 +30,11 @@ Poster
 
 Altra bella chicca è dove vanno a finire i cuccioli di Imperatore dopo che li hai fatti nascere. Ciascuno raggiungerà un bioma diverso e potrai vederli cresciuti! Belli di papà!
 
-[Imperatori min 02.50](https://www.youtube.com/watch?v=xz51IF_Xn30)
+[Imperatori min 02.50] (https://www.youtube.com/watch?v=xz51IF_Xn30)
+
+### Razzo
+Gli Imperatori ti hanno proprio salvato. Immagina cosa sarebbe successo se fossi partito prima di aver disattivato il cannone. Saresti esploso?
+[Razzo](https://www.youtube.com/watch?v=7gk5BgthxqE)
 
 ### Sunbeam
 
@@ -40,7 +44,7 @@ E non solo, con il senno di poi, avresti potuto evitare che i tuoi salvatori ven
 
 ### Santuari
 
-Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per recuperarli più facilmente. In caso contrario, ti lasciamo anche il video.
+Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save, se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per raggiungerli più facilmente. In caso contrario, ti lasciamo anche il video.
 
 save
 [mappa interattiva](https://subnauticamap.io/)
@@ -55,10 +59,10 @@ foto pda
 [Warper](https://www.youtube.com/watch?v=BBTGNPAxU_w)
 
 ### Terraformer
-Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avevano inserito il terraformer, lo strumento per modellare il mondo. Chissà cosa sarebbe successo se fosse caduto in mani sbagliate! Forse lo scopriremo. Sebbene oggi lo strumento sia rimosso, esistono mod che lo reinseriscono. 
+Come già accennato dagli altri sbircioni, in passato i nostri sviluppatori avevano inserito il terraformer, lo strumento per modellare il mondo. Chissà cosa sarebbe successo se fosse caduto in mani sbagliate! Forse lo scopriremo, perché sebbene oggi lo strumento sia rimosso, esistono mod che lo reinseriscono. 
 
-[Terraformer](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
+[Terraformer originale](https://youtu.be/t0VlA-lVSSo?si=u1VqZLgfhRToKhEa)
 
-
+### Capsule 
 
 
