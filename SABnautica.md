@@ -55,7 +55,7 @@
 ## Warper
 
 ### Passiamo ora a parlare di quanto possa esser bizzarro il comportamento di alcune creature del mare.
-### I Warper sono aggressivi nei tuoi confronti solo quando sei infetto. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro. Il motivo? Lo intuisci dal pda.
+### I Warper sono aggressivi nei tuoi confronti solo quando sei infetto ed il danno che ti causeranno aumenta con l'avanzare dell'infezione. Sia all'inizio della tua avventura che una volta curato, non verrai attaccato da loro, Il motivo? Lo intuisci dal pda.
 
 <div>
 <details>
