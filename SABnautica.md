@@ -44,11 +44,8 @@
 
 ## Santuari
 
-### Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la mappa che un save, se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per raggiungerli più facilmente. In caso contrario, ti lasciamo anche il video.
+### Ecco, se non ti senti abbastanza in colpa per aver distrutto delle famiglie, te ne diciamo un'altra che farà più male: hai perso del content. Ci riferiamo a 3 templi di alieni che non hai trovato. Qui c'è sia la [mappa interattiva](https://subnauticamap.io/) che un [save](https://github.com/4claws/SABnautica/blob/f1a2101dd4dd0e7961026465cfc399063be9a7d9/slot0001-20240305T190648Z-001.zip), se vorrai recuperarlo in game. Nel save puoi attivare i segnali dei radiofari che ti abbiamo inserito per raggiungerli più facilmente. In caso contrario, ti lasciamo anche i video.
 
-save
-[mappa interattiva](https://subnauticamap.io/)
-video
 
 ## Warper
 
